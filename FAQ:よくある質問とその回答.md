@@ -5,12 +5,12 @@
 ```json
 {
  "resourceType": "MedicationRequest",
- "medication": "ワソラン5mg 2ml", 1ml
+ "medication": "ワソラン5mg 2ml"
  "dosage": "ワソラン(5mg) 2mlから1mlとって、生食20mlを用いて希釈して総量20mlとして側管より頻脈が収まるまで緩徐に静注する"
 }
 {
  "resourceType": "MedicationRequest",
- "medication": "生食20ml", 19ml
+ "medication": "生食20ml"
  "dosage": "ワソラン(5mg) 2mlから1mlとって、生食20mlを用いて希釈して総量20mlとして側管より頻脈が収まるまで緩徐に静注する"
 }
 ```
@@ -23,8 +23,10 @@
  "contained":  [{
    "resourceType": "Medication:,
    "ingredient": [{
-     "item": "ワソラン(5mg) 2ml", 1ml
-     "item": "生食20ml", 19ml
+     "item": "ワソラン(5mg) 2ml"
+    },
+    {
+      "item": "生食20ml"
      }]
    }],
   "dosage": "ワソラン(5mg) 2mlから1mlとって、生食20mlを用いて希釈して総量20mlとして側管より頻脈が収まるまで緩徐に静注する"
