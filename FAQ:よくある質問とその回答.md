@@ -21,7 +21,7 @@
 {
  "resourceType": "MedicationRequest",
  "contained":  [{
-   "resourceType": "Medication:,
+   "resourceType": "Medication",
    "ingredient": [{
      "item": "ワソラン(5mg) 2ml"
     },
